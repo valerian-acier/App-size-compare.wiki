@@ -1,2 +1,4 @@
 Welcome to the dataviz wiki!
-![Photo](file:///home/anthony/Téléchargements/77049752_484845542133695_393047665736155136_n.jpg)
+
+# Schema
+![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_101615.jpg)
