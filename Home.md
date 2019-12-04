@@ -15,6 +15,15 @@ Valérian Acier, Anthony Baccuet, Valentin Berger et Guillaume Vanel
 * ... s'intéresser au nombre d'applications téléchargées et pas forcément utilisées ?
 
 Choix final : problématique 7 : comparaison des applications équivalente. On se concentrera notamment sur la taille des applications et son évolution au fil des mises à jour. Une comparaison de la même application sur différents OS sera aussi considérée (il s'agit en effet d'alternatives pour un même besoin). 
+
+### Réflexion sur les données
+Données auxquelles nous avons accès:
+* Versions d'une application (API)
+* Taille d'une aplication (su les différents OS) (API)
+* Taille en fonction des versions (web scapping)
+* Popularité des applications (API)
+* Dates des mises à jour (API ou web scrapping)
+* Capacité mémoire des télṕhones (web scrapping)
 ### Schema
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102412.jpg)
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102452.jpg)
