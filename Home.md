@@ -16,6 +16,10 @@ Valérian Acier, Anthony Baccuet, Valentin Berger et Guillaume Vanel
 
 Choix final : problématique 7 : comparaison des applications équivalente. On se concentrera notamment sur la taille des applications et son évolution au fil des mises à jour. Une comparaison de la même application sur différents OS sera aussi considérée (il s'agit en effet d'alternatives pour un même besoin). 
 
+### Esquisses
+Après production d'une dizaine d'esquisses, les esquisses suivantes ont été choisies pour être conservées et représenter une base de travail:
+![Esquisse sélectionnée](https://github.com/Sitiel/dataviz/blob/master/image/esquisse.jpg)
+
 ### Réflexion sur les données
 Données auxquelles nous avons accès:
 * Versions d'une application (API)
