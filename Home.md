@@ -14,7 +14,7 @@ Valérian Acier, Anthony Baccuet, Valentin Berger et Guillaume Vanel
 * ... corréler les performances / attributs des téléphones à l'évolution des applications mobiles ?
 * ... s'intéresser au nombre d'applications téléchargées et pas forcément utilisées ?
 
-Choix final : problématique 7 : comparaison des applications équivalente. On se concentrera notamment sur la taille des applications et son évolution au fil des mises à jour. Une comparaison de la même application sur différents OS sera aussi considérée (il s'agit en effet d'alternatives pour un même besoin). 
+Choix final : problématique 7 : comparaison des applications équivalente. On se concentrera notamment sur la taille des applications et son évolution au fil des mises à jour. Une comparaison de la même application sur différents OS sera aussi considérée (il s'agit en effet d'alternatives pour un même besoin). Ce projet serait axé vers le grand public, dans un but de permettre la comparaison des applications avant leur téléchargement, et peut-être de l'OS souhaité avant l'achat d'un téléphone.
 
 ### Esquisses
 Après production d'une dizaine d'esquisses, les esquisses suivantes ont été choisies pour être conservées et représenter une base de travail:
@@ -28,12 +28,23 @@ Données auxquelles nous avons accès:
 * Popularité des applications (API)
 * Dates des mises à jour (API ou web scrapping)
 * Capacité mémoire des télṕhones (web scrapping)
-### Schema
+* Taille des versions des différents OS
+
+Données que nous pouvons générer ou simuler:
+* Prédiction de l'évolution future de la taille des applications (à partir des données passées)
+* Profils d'applications pour une personne lambda, pour un utilisateur minimaliste ...
+* Statistiques d'utilisation (par exemple consommation d'internet) pour certaines applications (à partir de notre propore utilisation).
+
+Parmi ces données, celles que nous utiliserons sont les versions des applications l'évolution de leur taille et leur popularité. Les données des téléphones seront peut-être ajoutées.
+
+
+
+### Crazy 8s
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102412.jpg)
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102452.jpg)
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102514.jpg)
 
-# Détail
+### Raffinement
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_101615.jpg)
 
 # Contexte du projet
