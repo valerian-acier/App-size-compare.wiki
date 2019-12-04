@@ -4,7 +4,7 @@ Valérian Acier, Anthony Baccuet, Valentin Berger et Guillaume Vanel
 
 # Contexte du projet
 
-## Problématique
+### Problématique
 
 Les questions suivantes représentent les différentes problématiques possibles de notre sujet :
 
