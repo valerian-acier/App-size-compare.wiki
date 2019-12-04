@@ -1,6 +1,21 @@
-Welcome to the dataviz wiki!
+# Projet de visualisation de données
+## Comparaison des tailles d'applications mobiles et de leur évolution au fil des mises à jour.
+Valérian Acier, Anthony Baccuet, Valentin Berger et Guillaume Vanel 
 
-# Schema
+### Recherche de problématique: Comment pourrait-on...
+* ... montrer que la taille croissante des applications pousse à la consommation de nouveau téléphones ?
+* ... montrer l'impact des applications sur la consommation électrique ?
+* ... montrer l'impact de la taille des applications sur leur popularité, ou inversement ?
+* ... montrer l'impact du nombre croissant d'applications sur la consommation de nouveau téléphones ?
+* ... visualiser l'évolution des ressources hardware nécessaire au fonctionnement des applications ?
+* ... visualiser les différents profils d'utilisateurs d'applications mobiles et leurs besoins en terme de ressources hardware, permissions à accorder, etc. ?
+* ... comparer les applications alternatives pour un même besoin en fonction des ressources hardware (notamment taille de l'application) nécessaires à leur fonctionnement ?
+* ... comparer les différents OS en terme de consommation de données et taille des applications disponibles ?
+* ... corréler les performances / attributs des téléphones à l'évolution des applications mobiles ?
+* ... s'intéresser au nombre d'applications téléchargées et pas forcément utilisées ?
+
+Choix final : problématique 7 : comparaison des applications équivalente. On se concentrera notamment sur la taille des applications et son évolution au fil des mises à jour. Une comparaison de la même application sur différents OS sera aussi considérée (il s'agit en effet d'alternatives pour un même besoin). 
+### Schema
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102412.jpg)
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102452.jpg)
 ![](https://github.com/Sitiel/dataviz/blob/master/image/IMG_20191128_102514.jpg)
