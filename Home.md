@@ -27,8 +27,10 @@ Après production d'une dizaine d'esquisses, les esquisses suivantes ont été c
 ![Esquisse sélectionnée](https://github.com/Sitiel/dataviz/blob/master/image/esquisse.jpg)
 
 ### Réflexion sur les données
-**Les données que nous avons :** Les versions des applications, leur taille actuelle (dernière version), leur popularité, les permissions requises, les dates des différentes mises à jour, les catégories correspondantes. Au travers de différentes API, il est aussi possible de comparer les tailles des applications selon l'OS, et par du web scrapping, de connaître la taille de chaque mise à jour, ainsi que les capacité de méoire interne de différents téléphones.
+**Les données que nous avons :** Les versions des applications, leur taille actuelle (dernière version), leur popularité, les permissions requises, les dates des différentes mises à jour, les catégories correspondantes. Au travers de différentes API, il est aussi possible de comparer les tailles des applications selon l'OS, et par du web scrapping, de connaître la taille de chaque mise à jour, ainsi que les capacité de mémoire interne de différents téléphones.
+
 **Les données que nous pouvons créer/simuler :** Prédiction des tailles des applications, créer un profil type d'utilisateurs, taille totale des applications par défaut et son évolution en considérant les mises-à-jour automatiques.
+
 **Les données que nous souhaitons :** La taille des applications selon leur versions, leurs permissions, leurs catégories, leur consommation, selon Google/Apple Store, popularité des applications, dates des mise à jour, mémoire internes des téléphones, tailles des versions des OS.
 
 ### Crazy 8s
