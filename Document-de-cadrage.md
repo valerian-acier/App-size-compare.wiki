@@ -25,7 +25,21 @@ Une des fonctionnalités envisagées est de permettre à un utilisateur de défi
 La visualisation est très intéressante et fait bien ressortir l'impact de chaque filtre avec des animations, cependant elle ne permet que de comparer des téléphones, ce qui dans notre cas n'est pas seulement ce qui nous intéresse vu que l'on souhaite aussi faire ressortir la taille des différentes applications.
 
 # Organisation
-La communication au sein du groupe est assurée par un serveur discord mis en place dans ce but. Les codes seront partagés sur ce répertoire github afin d'assurer la gestion de versions. Cette communication efficace permettra de s'organiser de manière flexible en partageant l'information de ce qui a été effectué par chacun à tout moment. 
+La communication au sein du groupe est assurée par un serveur discord mis en place dans ce but. 
+
+Pour faciliter le développement, nous mettons en place un trello, qui est un tableau pour la gestion de projet et qui nous permet de créer des tâches et de les attribuer. Nous allons ainsi attribuer les différentes tâches à réaliser à chaque membre du groupe en fonction de ses affinités, et nous pourrons ainsi suivre l'évolution du développement et voir quelles sont les différentes tâches qui posent problème et nous pencher à plusieurs sur celles-ci.
+
+Les codes seront partagés sur ce répertoire github afin d'assurer la gestion de versions.
+Pour chaque fonctionnalité représentée par une tâche trello une branche sera faite et lorsque que la fonctionnalité sera prête elle sera margée à la branche principale et la tache trello sera déplacée dans la partie terminée.
+
+Cette communication efficace permettra de s'organiser de manière flexible en partageant l'information de ce qui a été effectué par chacun à tout moment.
+
+Plusieurs parties vont être nécessaires pour le bon fonctionnement du projet.
+* Récupération des données
+* Prétraitements des données
+* Interface D3 sélection Applications mobiles
+* Interface D3 sélection téléphone
+* Animations et interactions D3
 
 # Esquisses finales
 Les esquisses finales sont disponibles dans la partie raffinement de la [Séance 1](https://github.com/Sitiel/dataviz/wiki/S%C3%A9ance-1).
