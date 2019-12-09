@@ -19,5 +19,4 @@ La communication au sein du groupe est assurée par un serveur discord mis en pl
 
 # Esquisses finales
 
-Les esquisses finales sont disponibles dans la partie raffinement de la page Séance 1.
-
+Les esquisses finales sont disponibles dans la partie raffinement de la [Séance 1](https://github.com/Sitiel/dataviz/wiki/S%C3%A9ance-1).
