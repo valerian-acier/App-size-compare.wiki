@@ -6,13 +6,24 @@ L'objectif est de permettre un choix informé lors du choix des applications à 
 
 # À qui s’adresse la visualisation, quelles tâches seront effectuées au travers de votre projet ?
 
-La visualisation s'adresse au grand public, à tout utilisateur de smartphone. Au travers de notre projet, la sélection et comparaison de différentes applications et différents stores sera effectuée. Un utilisateur pourra sélectionner les applications ou catégories qui l'intéressent pour comparer les solutions qui existent dans ces catégories, ou visualiser l'espace mémoire requis par l'ensemble d'applications sélectionnées. Un utilisateur pourra aussi étudier la taille des mises-à-jour des applciations choisies, afin de se rendre compte à quel vitesse le besoin en mémoire croît et de se projeter pour considérer ses besoins en terme de modèle de smartphone.
+La visualisation s'adresse au grand public, à tout utilisateur de smartphone. Au travers de notre projet, la sélection et comparaison de différentes applications et différents stores sera effectuée. Un utilisateur pourra sélectionner les applications ou catégories qui l'intéressent pour comparer les solutions qui existent dans ces catégories, ou visualiser l'espace mémoire requis par l'ensemble d'applications sélectionnées. Un utilisateur pourra aussi étudier la taille des mises-à-jour des applications choisies, afin de se rendre compte à quel vitesse le besoin en mémoire croît et de se projeter pour considérer ses besoins en terme de modèle de smartphone.
 
 # Sources de données choisies
 
 Les données sur les applications seront récupérées via l'API AppMonsta, permettant de connaître la popularité, taille en mémoire, catégorie, etc. des applications. Afin de connaître la taille de chacune des mises-à-jour des applications choisies, un web scrapping sera effectué sur les informations du site https://androidapksfree.com/. De nombreuses autres APIs ou site web peuvent être utilisés, la plupart gratuits, au moins pour une partie des informations ou sur une période d'essai suffisante.
 
 # Travaux important liés au projet
+
+## Premier projet : https://sensortower.com/blog/ios-app-size-growth
+C'est un article reprenant les idées que l'on souhaite faire ressortir dans notre visualisation pour les applications sur iOS, cela met en évidence l'évolution de la taille des principales applications sur l'App store.
+
+
+## Deuxième projet : https://sweetpricing.com/blog/2017/02/average-app-file-size/
+Un deuxième article mettant en évidence cette fois-ci les différentes catégories d'applications et leurs taille moyenne, et comparant aussi la taille moyenne des applications sur iOS et sur Android.
+
+## Troisième projet : https://www.productchart.com/smartphones/
+Une des fonctionnalités envisagée est de permettre à un utilisateur de définir son utilisation sur son téléphone pour lui indiquer quels téléphone sont adaptés en terme de stockage et dans combien de temps sera t'il obsolète en suivant l'évolution de la taille des applications, cette visualisation met en évidence les différents téléphones existant avec leurs stockages et leurs prix.
+   
 
 # Organisation
 La communication au sein du groupe est assurée par un serveur discord mis en place dans ce but. Les codes seront partagés sur ce répertoire github afin d'assurer la gestion de versions. Cette communcation efficace permettra de s'organiser de manière flexible en partageant l'information de ce qui a été effectué par chacun à tout moment. 
