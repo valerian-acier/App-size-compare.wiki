@@ -19,5 +19,5 @@ La communication au sein du groupe est assurée par un serveur discord mis en pl
 
 # Esquisses finales
 
-Les esquisses finales sont disponibles 
+Les esquisses finales sont disponibles dans la partie raffinement de la page Séance 1.
 
