@@ -14,7 +14,7 @@ Les données sur les applications seront récupérées via l'API AppMonsta, perm
 
 ## Premier projet : https://sensortower.com/blog/ios-app-size-growth
 C'est un article reprenant les idées que l'on souhaite faire ressortir dans notre visualisation pour les applications sur iOS, cela met en évidence l'évolution de la taille des principales applications sur l'App store.
-En revanche elle ne donne aucune info sur les applications Android et les visualisations ne restent que très sommaires avec aucune interaction possible et des informations très limitées. C'est un article publié par l'entreprise "sensortower" qui est en faite une publicité pour leurs donnés (payante) car ils proposent justement une base de données complète sur entre autres l’évolution de tailles des applications.
+En revanche elle ne donne aucune informations sur les applications Android et les visualisations ne restent que très sommaires avec aucune interaction possible et des informations très limitées. C'est un article publié par l'entreprise "sensortower" qui est en faite une publicité pour leurs donnés (payante) car ils proposent justement une base de données complète sur entre autres l’évolution de tailles des applications.
 
 ## Deuxième projet : https://sweetpricing.com/blog/2017/02/average-app-file-size/
 Un deuxième article mettant en évidence cette fois-ci les différentes catégories d'applications et leurs tailles moyennes, et comparant aussi la taille moyenne des applications sur iOS et sur Android, qui est aussi une information que l'on souhaite prendre en compte et mettre en évidence dans notre visualisation.
