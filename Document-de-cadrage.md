@@ -9,6 +9,7 @@ La visualisation s'adresse au grand public, à tout utilisateur de smartphone. A
 # Sources de données choisies
 
 Les données sur les applications seront récupérées via l'API AppMonsta, permettant de connaître la popularité, taille en mémoire, catégorie, etc. des applications. Afin de connaître la taille de chacune des mises à jour des applications choisies, un web scrapping sera effectué sur les informations du site https://androidapksfree.com/. De nombreuses autres APIs ou site web peuvent être utilisés, la plupart gratuits, au moins pour une partie des informations ou sur une période d'essai suffisante.
+Si au final nous n'arrivons pas à correctement exploiter ces sources de données, nous avons toujours la possibilité d'effectuer ces mesures en téléchargeant directement les applications. Cela réduira le nombre d'applications et de versions dont nous pourrons récupérer les données, mais cela reste une solution de secours.
 
 # Travaux importants liés au projet 
 
